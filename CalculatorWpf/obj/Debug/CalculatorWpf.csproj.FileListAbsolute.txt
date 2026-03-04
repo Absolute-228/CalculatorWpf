@@ -1,0 +1,14 @@
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\bin\Debug\CalculatorWpf.exe.config
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\bin\Debug\CalculatorWpf.exe
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\bin\Debug\CalculatorWpf.pdb
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.csproj.AssemblyReference.cache
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\MainWindow.baml
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\MainWindow.g.cs
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\App.g.cs
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf_MarkupCompile.cache
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.g.resources
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.Properties.Resources.resources
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.csproj.GenerateResource.cache
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.csproj.CoreCompileInputs.cache
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.exe
+C:\Users\rusol\source\repos\CalculatorWpf\CalculatorWpf\obj\Debug\CalculatorWpf.pdb
